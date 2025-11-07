@@ -1,0 +1,103 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Product A",
+      "price": 220,
+      "description": "This is product A",
+      "thumbnail": "https://picsum.photos/200/300.webp",
+      "stock": 100,
+      "categoryId": 1
+    },
+    {
+      "id": 2,
+      "title": "Product B",
+      "price": 180,
+      "description": "This is product B",
+      "thumbnail": "https://picsum.photos/200/300.webp",
+      "stock": 100,
+      "categoryId": 1
+    },
+    {
+      "id": 3,
+      "title": "Product C",
+      "price": 120,
+      "description": "This is product C",
+      "thumbnail": "https://picsum.photos/200/300.webp",
+      "stock": 100,
+      "categoryId": 2
+    },
+    {
+      "id": 4,
+      "title": "Product D",
+      "price": 150,
+      "description": "This is product D",
+      "thumbnail": "https://picsum.photos/200/300.webp",
+      "stock": 100,
+      "categoryId": 2
+    },
+    {
+      "id": 5,
+      "title": "Product E",
+      "price": 200,
+      "description": "This is product E",
+      "thumbnail": "https://picsum.photos/200/300.webp",
+      "stock": 100,
+      "categoryId": 3
+    },
+    {
+      "id": 6,
+      "title": "Product F",
+      "price": 250,
+      "description": "This is product F",
+      "thumbnail": "https://picsum.photos/200/300.webp",
+      "stock": 100,
+      "categoryId": 3
+    },
+    {
+      "title": "vanhhhhhhhh",
+      "price": 3e+40,
+      "categoryId": 3,
+      "description": "thftghthtrhtryh",
+      "thumbnail": "",
+      "stock": 1,
+      "id": 7
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "title": "Technology",
+      "slug": "technology"
+    },
+    {
+      "id": 2,
+      "title": "Clothing",
+      "slug": "clothing"
+    },
+    {
+      "id": 3,
+      "title": "Others",
+      "slug": "others"
+    },
+    {
+      "title": "vanhhhhh",
+      "slug": "vanhkhongngoan",
+      "id": 4
+    }
+  ],
+  "users": [
+    {
+      "email": "vanh77@gmail.com",
+      "password": "$2a$10$FkN7.i0sO1pfphTAj6zp7OIK4rbCEg8wm/7Fw8LcGQm8fmvc/jSlm",
+      "username": "Ngô",
+      "id": 1
+    },
+    {
+      "email": "a@gmail.com",
+      "password": "$2a$10$gMKYGX/.v/sJE/UQljwoiOHf0ac7u2Y4kz.acUsocCICeROB8XSmq",
+      "role": "admin",
+      "id": 2
+    }
+  ]
+}
